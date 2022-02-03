@@ -28,3 +28,4 @@ Minutes:
   - select react library to send requests
   - figure out how to connect front and back locally
   - add router, which receives request, connects to db, returns value
+  - kevin and Xian on frontend, edmund and vinh on backend
