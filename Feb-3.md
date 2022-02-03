@@ -8,10 +8,10 @@ Agenda:
 
 Minutes:
 - Project Ideas
--- Convert Project Ideas doc into our Project Proposal handin
+- - Convert Project Ideas doc into our Project Proposal handin
 -- 
 - Meeting with TA Tomorrow
--- ask what we should put in the documentation
+- - ask what we should put in the documentation
 -- how much detail for features and user story?
 -- and how much detail for technology?
 - Programming style guides
