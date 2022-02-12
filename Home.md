@@ -5,3 +5,12 @@ Recipeasy aims to make meal planning simple. In today’s world everyone is busy
 ## Team Members
 ***
 
+|     Name      | Github Username |
+| :-----------: |:---------------:|
+| Kevin Derksen |    123kevyd     |
+| Edmund Wong   |     wonge1      |
+| Xian Mardiros | RightMakesMight |
+| Vinh Tran     |  vinhtrann      |
+| Sebastian Araneda | sebaraneda  |
+
+
