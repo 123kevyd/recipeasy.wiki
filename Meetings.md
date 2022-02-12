@@ -26,6 +26,18 @@ All group members were in attendance
   * Reviewed the grading rubric
   * Began setup of GitHub repo (Project board, discord bot, README)
 
+
+| Date        | Start           | Length  |
+| :-----------: |:-------------:| :----:|
+| February 3rd 2022      | 4:00pm CST | 1h |
+
+All group members were in attendance
+
+  * Converted project ideas document into the project proposal
+  * Setup programming style - (Decompose methods, braces on a new line, lowercase_variable, BEM for class names))
+  * Created first set of technical tasks to get the project started
+  * Divided team members into frontend and backend groups (Kevin & Xian on frontend, Vinh, Edmund, & Sebastian on backend)
+
 # Week 3
 ***
 
