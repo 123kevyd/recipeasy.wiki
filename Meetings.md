@@ -40,18 +40,56 @@ All group members were in attendance
 
 # Week 3
 ***
+| Date        | Start           | Length  |
+| :-----------: |:-------------:| :----:|
+| February 8th      | 3:00pm CST | 1h 15m|
+
+**Backend meeting** <br/>
+All backend group members were in attendance (Edmund, Sebastian, & Vinh)
+  * Began implementing a mock backend with Sequelize
+  * Onboarding Sebastian with the stack and current project ideas
+  * Went over potential architectures
+
+| Date        | Start           | Length  |
+| :-----------: |:-------------:| :----:|
+| February 9th      | 12:30pm CST | 1h 30m|
+
+All group members were in attendance
+  * Decide on meeting time with TA
+  * Assigned block diagram to Edmund
+  * Brainstormed how the application would be hosted
+  * Created the database schema
+  * Defined APIs
+  * Front-end members tasked with creating design prototypes
+
+| Date        | Start           | Length  |
+| :-----------: |:-------------:| :----:|
+| February 10th      | 3:00pm CST | 1h |
+
+**Frontend meeting** <br/>
+All frontend group members were in attendance (Kevin & Xian)
+
+  * Reviewed design mock-ups
+  * Discussed how to combine aspects of both mockups as well as other ideas to create the final design
+  * Discussed how navigation will work between different pages
+  * Decided on a website with three main functions
+    * My Kitchen - Allow users to input things like equipment, food intolerances, and ingredients
+    * Cookbook - Allow users to browse all recipes with a variety of filters (Ex: Current ingredients, equipment, etc)
+    * Meal Planning - Allow users to combine multiple recipes into one cohesive plan in three phases
+      1. Pick Recipes
+      2. Review Ingredients
+      3. Integrations with grocery stores/delivery services
+
+| Date        | Start           | Length  |
+| :-----------: |:-------------:| :----:|
+| February 12th      | 12:45pm CST | 45m|
+
+**Backend meeting** <br/>
+All backend group members were in attendance (Edmund, Sebastian, & Vinh)
+
+  * Created a database diagram and clarified relationships
+  * Went over the database schema
+  * Discussed, assigned priorities, and distributed tasks
 
 # Week 4
-***
-
-# Week 5
-***
-
-# Week 6
-***
-
-# Week 7
-***
-
-#Week 8
 ***
