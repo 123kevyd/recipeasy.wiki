@@ -93,3 +93,6 @@ All backend group members were in attendance (Edmund, Sebastian, & Vinh)
 
 # Week 4
 ***
+| Date        | Start           | Length  |
+| :-----------: |:-------------:| :----:|
+| February 14th      | 1pm CST | ??m|
