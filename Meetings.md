@@ -95,4 +95,11 @@ All backend group members were in attendance (Edmund, Sebastian, & Vinh)
 ***
 | Date        | Start           | Length  |
 | :-----------: |:-------------:| :----:|
-| February 14th      | 1pm CST | ??m|
+| February 14th      | 1:00pm CST | ??m|
+
+All group members were in attendance
+  * Discussed what needs to be done for sprint 2
+  * Decided on Github actions for CI
+  * Discussed domain name
+  * Combined presentation slides, practiced and timed presentation
+  * 
