@@ -95,7 +95,7 @@ All backend group members were in attendance (Edmund, Sebastian, & Vinh)
 ***
 | Date        | Start           | Length  |
 | :-----------: |:-------------:| :----:|
-| February 14th      | 1:00pm CST | ??m|
+| February 14th      | 1:00pm CST | 45m|
 
 All group members were in attendance
   * Discussed what needs to be done for sprint 2
