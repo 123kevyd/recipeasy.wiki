@@ -102,4 +102,12 @@ All group members were in attendance
   * Decided on Github actions for CI
   * Discussed domain name
   * Combined presentation slides, practiced and timed presentation
+
+| Date        | Start           | Length  |
+| :-----------: |:-------------:| :----:|
+| February 16th      | 12:30pm CST | ??m|
+
+All group members were in attendance
+  * Ironed out presentation details
+  * Discussed table names
   * 
