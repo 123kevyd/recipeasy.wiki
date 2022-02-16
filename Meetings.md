@@ -105,9 +105,10 @@ All group members were in attendance
 
 | Date        | Start           | Length  |
 | :-----------: |:-------------:| :----:|
-| February 16th      | 12:30pm CST | ??m|
+| February 16th      | 12:30pm CST | 1h|
 
 All group members were in attendance
   * Ironed out presentation details
-  * Discussed table names
-  * 
+  * Discussed table names & the backend API
+  * Practiced and ironed out presentation
+  * Extra things for the backend
