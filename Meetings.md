@@ -127,5 +127,5 @@ Kevin and Xian in Attendance
 | February 18th      | 1:00pm CST | ??h|
 
 All group members were in attendance
-  * Discussed API details
-  *
+  *  Discussed API details
+  *  Setup connection between the frontend and backend
