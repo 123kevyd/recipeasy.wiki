@@ -115,9 +115,17 @@ All group members were in attendance
 
 | Date        | Start           | Length  |
 | :-----------: |:-------------:| :----:|
-| February 17th      | 7pm CST | 1.25h|
+| February 17th      | 7pm CST | 1:15h|
 
 Kevin and Xian in Attendance
   * Discuss how to fetch data from api
   * Break down front end tasks into smaller dev tasks
   * Peer-programmed to create a component that makes an API call
+
+| Date        | Start           | Length  |
+| :-----------: |:-------------:| :----:|
+| February 18th      | 1:00pm CST | ??h|
+
+All group members were in attendance
+  * Discussed API details
+  *
