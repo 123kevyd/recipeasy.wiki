@@ -115,7 +115,7 @@ All group members were in attendance
 
 | Date        | Start           | Length  |
 | :-----------: |:-------------:| :----:|
-| February 17th      | 7pm CST | 1:15h|
+| February 17th      | 7pm CST | 1h 15m|
 
 Kevin and Xian in Attendance
   * Discuss how to fetch data from api
@@ -124,8 +124,8 @@ Kevin and Xian in Attendance
 
 | Date        | Start           | Length  |
 | :-----------: |:-------------:| :----:|
-| February 18th      | 1:00pm CST | ??h|
+| February 18th      | 1:00pm CST | 1h 30m|
 
 All group members were in attendance
-  *  Discussed API details
+  *  Discussed API interface details
   *  Setup connection between the frontend and backend
