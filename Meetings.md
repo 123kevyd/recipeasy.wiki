@@ -112,3 +112,12 @@ All group members were in attendance
   * Discussed table names & the backend API
   * Practiced and ironed out presentation
   * Extra things for the backend
+
+| Date        | Start           | Length  |
+| :-----------: |:-------------:| :----:|
+| February 17th      | 7pm CST | 1.25h|
+
+Kevin and Xian in Attendance
+  * Discuss how to fetch data from api
+  * Break down front end tasks into smaller dev tasks
+  * Peer-programmed to create a component that makes an API call
