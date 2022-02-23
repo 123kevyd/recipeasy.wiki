@@ -137,5 +137,6 @@ All group members were in attendance
 | February 22nd      | 1:00pm CST | ??m|
 
 All group members were in attendance
-  * Discussed how our branches would work
-  * 
+  * Discussed and decided on our branch process feature -> dev -> main
+  * Discussed testing frameworks - Decide and setup one for next meeting
+  *  
