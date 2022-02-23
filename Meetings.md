@@ -139,4 +139,4 @@ All group members were in attendance
 All group members were in attendance
   * Discussed and decided on our branch process feature -> dev -> main
   * Discussed testing frameworks - Decide and setup one for next meeting
-  *  
+  * Backend team will create the GET routes
