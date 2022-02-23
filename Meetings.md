@@ -129,3 +129,13 @@ Kevin and Xian in Attendance
 All group members were in attendance
   *  Discussed API interface details
   *  Setup connection between the frontend and backend
+
+# Week 5
+***
+| Date        | Start           | Length  |
+| :-----------: |:-------------:| :----:|
+| February 22nd      | 1:00pm CST | ??m|
+
+All group members were in attendance
+  * Discussed how our branches would work
+  * 
