@@ -134,9 +134,17 @@ All group members were in attendance
 ***
 | Date        | Start           | Length  |
 | :-----------: |:-------------:| :----:|
-| February 22nd      | 1:00pm CST | ??m|
+| February 22nd      | 1:00pm CST | 1h 15m|
 
 All group members were in attendance
   * Discussed and decided on our branch process feature -> dev -> main
   * Discussed testing frameworks - Decide and setup one for next meeting
   * Backend team will create the GET routes
+
+| Date        | Start           | Length  |
+| :-----------: |:-------------:| :----:|
+| February 24nd      | 2:00pm CST | 45m|
+
+Backend meeting - Vinh, Sebastian, and Edmund were in attendance
+  * Discussed testing frameworks
+  * Update on progress
