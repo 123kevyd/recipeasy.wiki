@@ -148,3 +148,14 @@ All group members were in attendance
 Backend meeting - Vinh, Sebastian, and Edmund were in attendance
   * Discussed testing frameworks
   * Update on progress
+
+| Date        | Start           | Length  |
+| :-----------: |:-------------:| :----:|
+| March 3rd      | 3:00pm CST | 45m|
+
+Frontend Minutes - Xian and Kevin were in attendance
+
+  * Should aim to have kitchen finished by sunday, and ability to view a recipe
+  * For class diagram, can also submit the component hierarchy xian made
+  * Did a code review, suggested that Cookbook page be embeded as a component in a tab in the [uid] page
+  * meeting again saturday, 10am
