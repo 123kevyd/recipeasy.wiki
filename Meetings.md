@@ -159,3 +159,12 @@ Frontend Minutes - Xian and Kevin were in attendance
   * For class diagram, can also submit the component hierarchy xian made
   * Did a code review, suggested that Cookbook page be embeded as a component in a tab in the [uid] page
   * meeting again saturday, 10am
+
+| Date        | Start           | Length  |
+| :-----------: |:-------------:| :----:|
+| March 7th      | 5:00pm CST | 1h|
+
+Frontend/Backend Minutes - Xian and Sebastian were in attendance
+
+  * Discussing and fixing user login and storing user id in the database
+  * Pushing finalized working changes into the feature branch "feature/26-create-login-page"
