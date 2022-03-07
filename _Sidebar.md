@@ -2,3 +2,4 @@
   * [Meetings](https://github.com/123kevyd/recipeasy/wiki/Meetings)
   * Design
     * [Block Diagram](https://github.com/123kevyd/recipeasy/wiki/Block-Diagram)
+    * [Class Diagram](https://github.com/123kevyd/recipeasy/wiki/Class-Diagram)
