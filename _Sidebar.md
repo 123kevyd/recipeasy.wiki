@@ -3,3 +3,4 @@
   * Design
     * [Block Diagram](https://github.com/123kevyd/recipeasy/wiki/Block-Diagram)
     * [Class Diagram](https://github.com/123kevyd/recipeasy/wiki/Class-Diagram)
+    * [Testing Plan](https://github.com/123kevyd/recipeasy/wiki/Testing-Plan)
