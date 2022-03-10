@@ -168,3 +168,11 @@ Frontend/Backend Minutes - Xian and Sebastian were in attendance
 
   * Discussing and fixing user login and storing user id in the database
   * Pushing finalized working changes into the feature branch "feature/26-create-login-page"
+
+| Date        | Start           | Length  |
+| :-----------: |:-------------:| :----:|
+| March 9th      | 12:30pm CST | 30m|
+
+Frontend/Backend Minutes - Edmund, Vihn, Xian, Kevin were in attendance
+
+  * Finalizing sprint 2 components
