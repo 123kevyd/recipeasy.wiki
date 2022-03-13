@@ -176,3 +176,23 @@ Frontend/Backend Minutes - Xian and Sebastian were in attendance
 Frontend/Backend Minutes - Edmund, Vihn, Xian, Kevin were in attendance
 
   * Finalizing sprint 2 components
+
+| Date        | Start           | Length  |
+| :-----------: |:-------------:| :----:|
+| March 13th      | 1:30pm CST | 1h30m|
+
+Frontend/Backend Minutes - Edmund, Vihn, Xian, Kevin, Sebastian were in attendance
+
+- Talking about sprint 3
+- Discussing core features
+- Refine 
+  - Viewing recipes
+  - Selecting and saving details
+- To Do
+  - Adding recipes
+  - Adding reviews
+- ci/cd working on it, undecided
+- Testing seems good to go
+- Lots of front end talk about how to filter on topics
+- Made tasks to work on
+- Divided tasks among
