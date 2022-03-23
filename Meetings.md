@@ -196,3 +196,11 @@ Frontend/Backend Minutes - Edmund, Vihn, Xian, Kevin, Sebastian were in attendan
 - Lots of front end talk about how to filter on topics
 - Made tasks to work on
 - Divided tasks among
+
+| Date        | Start           | Length  |
+| :-----------: |:-------------:| :----:|
+| March 23th      | 1:00pm CST | 30m|
+
+Frontend/Backend Minutes - Edmund, Vihn, Xian, Kevin, Sebastian were in attendance
+
+Planning for more meetings, work stalled out due to other classes
