@@ -149,6 +149,8 @@ Backend meeting - Vinh, Sebastian, and Edmund were in attendance
   * Discussed testing frameworks
   * Update on progress
 
+# Week 6
+
 | Date        | Start           | Length  |
 | :-----------: |:-------------:| :----:|
 | March 3rd      | 3:00pm CST | 45m|
@@ -159,6 +161,8 @@ Frontend Minutes - Xian and Kevin were in attendance
   * For class diagram, can also submit the component hierarchy xian made
   * Did a code review, suggested that Cookbook page be embeded as a component in a tab in the [uid] page
   * meeting again saturday, 10am
+
+# Week 7
 
 | Date        | Start           | Length  |
 | :-----------: |:-------------:| :----:|
@@ -177,11 +181,13 @@ Frontend/Backend Minutes - Edmund, Vihn, Xian, Kevin were in attendance
 
   * Finalizing sprint 2 components
 
+# Week 8
+
 | Date        | Start           | Length  |
 | :-----------: |:-------------:| :----:|
 | March 13th      | 1:30pm CST | 1h30m|
 
-Frontend/Backend Minutes - Edmund, Vihn, Xian, Kevin, Sebastian were in attendance
+Frontend/Backend Minutes - Edmund, Vinh, Xian, Kevin, Sebastian were in attendance
 
 - Talking about sprint 3
 - Discussing core features
@@ -197,10 +203,12 @@ Frontend/Backend Minutes - Edmund, Vihn, Xian, Kevin, Sebastian were in attendan
 - Made tasks to work on
 - Divided tasks among
 
+# Week 9
+
 | Date        | Start           | Length  |
 | :-----------: |:-------------:| :----:|
 | March 23th      | 1:00pm CST | 30m|
 
-Frontend/Backend Minutes - Edmund, Vihn, Xian, Kevin, Sebastian were in attendance
+Frontend/Backend Minutes - Edmund, Vinh, Xian, Kevin, Sebastian were in attendance
 
 Planning for more meetings, work stalled out due to other classes
