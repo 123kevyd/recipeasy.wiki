@@ -212,3 +212,21 @@ Frontend/Backend Minutes - Edmund, Vinh, Xian, Kevin, Sebastian were in attendan
 Frontend/Backend Minutes - Edmund, Vinh, Xian, Kevin, Sebastian were in attendance
 
 Planning for more meetings, work stalled out due to other classes
+
+| Date        | Start           | Length  |
+| :-----------: |:-------------:| :----:|
+| March 26th      | 2:00pm CST | 3h|
+
+Frontend/Backend Minutes - Edmund, Kevin
+
+Pair programming for front end react component (add recipe modal)
+
+# Week 10
+
+| Date        | Start           | Length  |
+| :-----------: |:-------------:| :----:|
+| March 27th      | 1:00pm CST | 30m|
+
+Frontend/Backend Minutes - Edmund, Vinh, Xian, Kevin, Sebastian were in attendance
+
+Went over all current ticekts, confirmed that sprint 3 is covered if we finish current tickets. Talked about timeline
