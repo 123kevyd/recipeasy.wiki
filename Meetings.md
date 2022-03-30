@@ -230,3 +230,11 @@ Pair programming for front end react component (add recipe modal)
 Frontend/Backend Minutes - Edmund, Vinh, Xian, Kevin, Sebastian were in attendance
 
 Went over all current ticekts, confirmed that sprint 3 is covered if we finish current tickets. Talked about timeline
+
+| Date        | Start           | Length  |
+| :-----------: |:-------------:| :----:|
+| March 30th      | 1:00pm CST | 30m|
+
+Frontend/Backend Minutes - Edmund, Vinh, Xian, Kevin, Sebastian were in attendance
+
+Talked about cleaning issue tracker, and setting code freeze date to be Apr 3. Went over group tickets and progress for help. Talk about org folders for sprint 4, input pro validation for sprint 4, load testing for sprint 4
