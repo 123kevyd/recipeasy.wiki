@@ -4,3 +4,4 @@
     * [Block Diagram](https://github.com/123kevyd/recipeasy/wiki/Block-Diagram)
     * [Class Diagram](https://github.com/123kevyd/recipeasy/wiki/Class-Diagram)
     * [Testing Plan](https://github.com/123kevyd/recipeasy/wiki/Testing-Plan)
+    * [Acceptance Testing For User Stories](https://github.com/123kevyd/recipeasy/wiki/Acceptance-Testing)
