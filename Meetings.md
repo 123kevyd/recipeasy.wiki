@@ -238,3 +238,11 @@ Went over all current ticekts, confirmed that sprint 3 is covered if we finish c
 Frontend/Backend Minutes - Edmund, Vinh, Xian, Kevin, Sebastian were in attendance
 
 Talked about cleaning issue tracker, and setting code freeze date to be Apr 3. Went over group tickets and progress for help. Talk about org folders for sprint 4, input pro validation for sprint 4, load testing for sprint 4
+
+| Date        | Start           | Length  |
+| :-----------: |:-------------:| :----:|
+| April 6th     | 1:10pm CST | 30m|
+
+Frontend/Backend Minutes - Edmund, Vinh, Kevin, Sebastian, and Xian were in attendance
+
+Discussed the putting acceptance tests into text, went over dev to ensure everything was fine
