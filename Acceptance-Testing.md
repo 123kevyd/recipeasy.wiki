@@ -13,4 +13,24 @@ Steps to create a new recipe:
 
 Steps to View/filter recipes:
 * Set up:
-    - After logging in, click the recipes tab on the top
+    - logging in
+    - click the recipes tab on the top
+* Recipe Sorting:
+    - Slowly click on each header 3 times => It should toggle between ascending sort, descending sort, and no sort
+    - Click on a non-sorted header, then another header => It should remove the sort on the first header, and add a sort to the second header
+* Recipe Filtering:
+    - Click on the pencil to the right of each filter => It should open a modal allowing you to edit the appropriate filter. (Repeat each of the following steps for each filter)
+    - Type in the text box a valid option then click on it => it should be added to the filter
+    - Click on the Trash icon beside the added option => it should be removed from the filter
+    - Close the modal by pressing OK, the x icon, outside the modal, and the escape key => the modal should close
+    - Click on the checkbox to the left of each filter such that only one filter is selected at a time => the displayed recipes should change so the only ones displayed are those that only use the items found in the filter
+    - Click on the checkboxes to the left of each filter so various combinations of filters are applied => the displayed recipes should change so the only ones displayed are those that only use the items found in each of the filters
+* View Recipes:
+    - Click on the View button on the left of each recipe row in the table => The view recipe modal should pop up
+    - The recipe title, time, description, restrictions, ingredients, equipment, and directions should show up, allow with the review related portion of the recipe
+    - Close the modal by pressing the x icon, outside the modal, and the escape key => the modal should close
+* Save Recipes:
+    - Click the view button for a recipe that has already been saved => The save recipe button should be unclickable and grey
+    - Exit that recipe, then click the view button for a recipe that has not been saved
+    - Click on the save recipe button => The button should turn grey and unclickable
+    - Exit that recipe, the open the recipes filter => the newly saved recipe should be reflected in that modal
