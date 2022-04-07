@@ -10,3 +10,7 @@ Steps to create a new recipe:
 - Select the number of stars for ratings and difficulty (They are required)
 - Enter in review text (optional)
 - Click on submit to create a review on the recipe
+
+Steps to View/filter recipes:
+-Set up:
+    - After logging in, click the recipes tab on the top
