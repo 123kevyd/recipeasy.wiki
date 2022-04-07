@@ -13,4 +13,4 @@ Steps to create a new recipe:
 
 Steps to View/filter recipes:
 * Set up:
-- After logging in, click the recipes tab on the top
+    - After logging in, click the recipes tab on the top
