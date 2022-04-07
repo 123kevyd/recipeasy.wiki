@@ -12,5 +12,5 @@ Steps to create a new recipe:
 - Click on submit to create a review on the recipe
 
 Steps to View/filter recipes:
--Set up:
+* Set up:
 - After logging in, click the recipes tab on the top
