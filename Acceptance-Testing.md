@@ -1,7 +1,7 @@
 # Rate Recipes
 Acceptance Criteria: Users are able to rate the recipes they see, and will see the aggregate of previous ratings
 
-Steps to create a new recipe:
+Steps to create a new review:
 - After logging in, click the recipes tab on the top
 - A list of the available recipes will be displayed, along with the aggregate of previous ratings shown alongside
 - View one of the recipes
@@ -10,6 +10,8 @@ Steps to create a new recipe:
 - Enter in review text (optional)
 - Click on submit to create a review on the recipe
 
+# View Recipes
+Acceptance Criteria: Users are able to view and sort through existing recipes while saving the ones they want
 Steps to View/filter recipes:
 * Set up:
     - logging in
