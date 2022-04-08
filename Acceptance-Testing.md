@@ -35,3 +35,16 @@ Steps to View/filter recipes:
     - Exit that recipe, then click the view button for a recipe that has not been saved
     - Click on the save recipe button => The button should turn grey and unclickable
     - Exit that recipe, the open the recipes filter => the newly saved recipe should be reflected in that modal
+
+# Add Recipes
+Acceptance Criteria: Users is able to add a new recipe and will be stopped from adding a bad recipe
+Steps to Add a Recipe:
+* Set up:
+    - logging in
+    - click the recipes tab on the top
+* Click Recipes Header
+* Click Add Button Near Cookbook Header
+    - opens add recipe modal
+* Fill in all fields
+    - will fail if certain fields are empty or negative (time, ingredient quantity, name, no ingredients, no instructions)
+*Modal should close and recipe should appear in the list
