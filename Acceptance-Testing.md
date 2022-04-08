@@ -1,5 +1,4 @@
 # Rate Recipes
-***
 Acceptance Criteria: Users are able to rate the recipes they see, and will see the aggregate of previous ratings
 
 Steps to create a new recipe:
