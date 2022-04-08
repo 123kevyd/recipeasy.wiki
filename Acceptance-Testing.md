@@ -1,3 +1,17 @@
+# Save Ingredients, Equipment, and Restrictions
+Acceptance Criteria: Users are able to add and remove their data for future filtering of recipes.
+
+To save user data:
+- In the kitchen menu, choose the category of user data to add
+- Select the autocomplete box
+- Either select an option from the dropdown, or type as options narrow, or type full name of the desired option if it does not already exist
+- hit enter
+- the option appears in the box of the selected category
+
+To delete user data:
+- press the trash box next to the undesired option
+- the item disappears
+
 # Rate Recipes
 Acceptance Criteria: Users are able to rate the recipes they see, and will see the aggregate of previous ratings
 
