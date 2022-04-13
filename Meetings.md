@@ -246,3 +246,16 @@ Talked about cleaning issue tracker, and setting code freeze date to be Apr 3. W
 Frontend/Backend Minutes - Edmund, Vinh, Kevin, Sebastian, and Xian were in attendance
 
 Discussed the putting acceptance tests into text, went over dev to ensure everything was fine
+
+| Date        | Start           | Length  |
+| :-----------: |:-------------:| :----:|
+| April 13th     | 1:00pm CST | 30m|
+
+Frontend/Backend Minutes - Edmund, Vinh, Kevin,  and Xian were in attendance
+- Discussed work required for sprint 4
+- Kevin assigned security scanner (sonarQube)
+- Vinh assigned to lint - standard code
+- Xian assigned to optimizing code
+- Edmund assigned to the presentation
+- Discussed seeding the production database to properly demo the project
+- Set times for future meetings
