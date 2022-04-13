@@ -249,7 +249,7 @@ Discussed the putting acceptance tests into text, went over dev to ensure everyt
 
 | Date        | Start           | Length  |
 | :-----------: |:-------------:| :----:|
-| April 13th     | 1:00pm CST | 30m|
+| April 13th     | 1:00pm CST | 45m|
 
 Frontend/Backend Minutes - Edmund, Vinh, Kevin,  and Xian were in attendance
 - Discussed work required for sprint 4
