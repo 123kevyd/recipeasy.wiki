@@ -251,7 +251,7 @@ Discussed the putting acceptance tests into text, went over dev to ensure everyt
 | :-----------: |:-------------:| :----:|
 | April 13th     | 1:00pm CST | 45m|
 
-Frontend/Backend Minutes - Edmund, Vinh, Kevin,  and Xian were in attendance
+Frontend/Backend Minutes - Edmund, Vinh, Kevin, and Xian were in attendance
 - Discussed work required for sprint 4
 - Kevin assigned security scanner (sonarQube)
 - Vinh assigned to lint - standard code
@@ -265,3 +265,9 @@ Frontend/Backend Minutes - Edmund, Vinh, Kevin,  and Xian were in attendance
 | April 16th     | 1:00pm CST | 45m|
 
 Frontend/Backend Minutes - Edmund, Vinh, Kevin, and Sebastian were in attendance
+- Discussed progress on sprint 4 tickets
+- Vinh waiting on Kevin's sonarqube changes to be pushed to start linting
+- Edmund still working on the presentation
+- Sebastian finishing up load testing, confirming requirements from group
+- Sebastian assigned to set up prod database on Waxbill endpoint
+- Set time for future meeting and finalized next steps
