@@ -259,3 +259,9 @@ Frontend/Backend Minutes - Edmund, Vinh, Kevin,  and Xian were in attendance
 - Edmund assigned to the presentation
 - Discussed seeding the production database to properly demo the project
 - Set times for future meetings
+
+| Date        | Start           | Length  |
+| :-----------: |:-------------:| :----:|
+| April 16th     | 1:00pm CST | 45m|
+
+Frontend/Backend Minutes - Edmund, Vinh, Kevin, and Sebastian were in attendance
